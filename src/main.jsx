@@ -5,11 +5,14 @@ import { RouterProvider } from 'react-router'
 import router from './routes/route'
 import { Provider } from 'react-redux'
 import { store } from './redux/store'
-
+import { ThemeProvider } from './Provider/ThemeProvider'
+ 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-       <Provider store={store}>
+    <Provider store={store}>
+      <ThemeProvider>
         <RouterProvider router={router} />
-      </Provider>
-   </StrictMode>,
+      </ThemeProvider>
+    </Provider>
+  </StrictMode>,
 )
